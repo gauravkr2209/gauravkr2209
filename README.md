@@ -57,21 +57,24 @@ End-to-end customer analytics pipeline: data validation, feature engineering, SQ
 Immersive 3D shopping experience and voice AI price comparison engine across Blinkit, Zepto, Amazon, Flipkart, Croma & Myntra.
 `TypeScript` · `3D` · `Voice AI`
 
+### [MakeItSecure](https://github.com/gauravkr2209/makeitsecure) — Django Website Vulnerability Scanner
+Django website vulnerability scanner with 6 passive-check agents, scoring sites out of 100. Live on Render: [makeitsecure.onrender.com](https://makeitsecure.onrender.com)
+`Django` · `Python` · `Security`
+
 ---
 
 ## Open Source
 
 **Merged:**
 - [langchain-ai/docs #7043](https://github.com/langchain-ai/docs/pull/7043) — merged
+- - [chunkhound #479](https://github.com/chunkhound/chunkhound/pull/479) — fix loguru printf-style calls to `{}` (fixes #458)
 
 **Open PRs — awaiting maintainer review:**
 - [openllmetry #4695](https://github.com/traceloop/openllmetry/pull/4695) — LanceDB positional-args fix — first human approval received
 - [openllmetry #4694](https://github.com/traceloop/openllmetry/pull/4694) — VoyageAI positional-args fix
 - [openllmetry #4707](https://github.com/traceloop/openllmetry/pull/4707) — Milvus positional-args fix
-- [chunkhound #479](https://github.com/chunkhound/chunkhound/pull/479) — fix loguru printf-style calls to `{}` (fixes #458)
 
 **Open issue:**
-- [openlit/openlit #1905](https://github.com/openlit/openlit/issues/1905) — Bug: Qdrant instrumentation drops span attributes for positionally-passed arguments
 
 ---
 
