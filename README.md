@@ -16,7 +16,12 @@ Building tools that answer questions before you finish asking them. Focused on R
 - 🎓 **MCA** — Tula's Institute, Dehradun (2024–26) | **BCA** — Dev Sanskriti Vishwavidyalaya (2021–24)
 - 💼 **Implementation Specialist (Trainee)** — Restroworks, 27 Jul – 4 Sep 2026 — POS / SaaS configuration and support
 - 🎯 **Target:** AI Engineer / ML Engineer / Automation Engineer — Delhi NCR
-- 📜 **Certification:** Generative AI Mastermind — Outskill, Sep 2026
+- 📜 **Certifications:**
+  - Generative AI Mastermind — Outskill, Sep 2026
+  - Claude Certified Architect-Professional — SkillsBooster Academy, Oct 2026
+  - Generative AI with Large Language Models — DeepLearning.AI / AWS, Nov 2026
+  - Machine Learning Specialization — DeepLearning.AI / Stanford Online, Nov 2026
+  - ADK Mastery — Nov 2026
 - 🌱 Currently learning: Machine Learning (Andrew Ng, Coursera) + building RAG and agent projects
 
 ## Tech Stack
@@ -66,15 +71,15 @@ Django website vulnerability scanner with 6 passive-check agents, scorin
 ## Open Source
 
 **Merged:**
+- [openllmetry #4694](https://github.com/traceloop/openllmetry/pull/4694) — VoyageAI positional-args span-attribute fix — merged 16 Dec 2026
+- [openllmetry #4695](https://github.com/traceloop/openllmetry/pull/4695) — LanceDB positional-args span-attribute fix — merged 16 Dec 2026
+- [openllmetry #4707](https://github.com/traceloop/openllmetry/pull/4707) — Milvus positional-args span-attribute fix — merged 16 Dec 2026
+- [chunkhound #479](https://github.com/chunkhound/chunkhound/pull/479) — fix loguru printf-style calls to `{}` (fixes #458)
 - [langchain-ai/docs #7043](https://github.com/langchain-ai/docs/pull/7043) — merged
-- - [chunkhound #479](https://github.com/chunkhound/chunkhound/pull/479) — fix loguru printf-style calls to `{}` (fixes #458)
 
 **Open PRs — awaiting maintainer review:**
-- [openllmetry #4695](https://github.com/traceloop/openllmetry/pull/4695) — LanceDB positional-args fix — first human approval received
-- [openllmetry #4694](https://github.com/traceloop/openllmetry/pull/4694) — VoyageAI positional-args fix
-- [openllmetry #4707](https://github.com/traceloop/openllmetry/pull/4707) — Milvus positional-args fix
-
-**Open issue:**
+- [mem0 #8339](https://github.com/mem0ai/mem0/pull/8339) — docs: fix broken #body-messages anchor in add-memories
+- [instructor #3252](https://github.com/567-labs/instructor/pull/3252) — fix(citation): dedupe and preserve quote order across context chunks
 
 ---
 
